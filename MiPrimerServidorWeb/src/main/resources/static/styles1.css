@@ -1,0 +1,113 @@
+{
+    --color-principal: #063b68;
+    --color-secundario: #4a6fa5;
+    --color-fondo: beige;
+    --color-texto: #333333;
+    --color-claro: #f0f0f0;
+}
+
+body {
+    font-family: Arial;
+    background-color: var(--color-fondo);
+    color: var(--color-texto);
+    margin: 20px;
+}
+
+img {
+    border-radius: 50%;
+}
+
+a {
+    color: var(--color-secundario);
+}
+
+a {
+    color: var(--color-principal);
+}
+
+header {
+    background-color: var(--color-principal);
+    color: var(--color-claro);
+    padding: 20px;
+}
+
+header h1 {
+    font-size: 2rem;
+}
+
+header h2 {
+    color: white;
+}
+
+header a {
+    color: #a8adc1;
+}
+
+nav {
+    display: flex;
+    gap: 20px;
+}
+
+h2 {
+    color: var(--color-secundario);
+    border-bottom: 2px solid var(--color-secundario);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    background-color: var(--color-secundario);
+    color: var(--color-claro);
+}
+
+td {
+    padding: 6px 8px;
+}
+
+.informacion {
+    margin-bottom: 30px;
+}
+
+.datos {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.hobbies {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.tarjeta {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background-color: white;
+    padding: 15px;
+    border: 1px solid #cccccc;
+}
+
+.tarjeta {
+    background-color: #e8edf2;
+}
+
+.tarjeta span {
+    font-size: 2rem;
+}
+
+footer {
+    background-color: var(--color-principal);
+    color: var(--color-claro);
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+}
+
+footer a {
+    color: #acc1d5;
+}
