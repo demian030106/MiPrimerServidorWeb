@@ -1,0 +1,153 @@
+:root {
+    --color-principal: #063b68;
+    --color-secundario: #4a6fa5;
+    --color-fondo: beige;
+    --color-texto: #333333;
+    --color-claro: #f0f0f0;
+    --color-tarjeta: #e8edf2;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--color-fondo);
+    color: var(--color-texto);
+    margin: 0;
+}
+
+header, footer {
+    background-color: var(--color-principal);
+    color: var(--color-claro);
+    padding: 20px;
+}
+
+h1, h2 {
+    font-family: Georgia, serif;
+}
+
+main {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+a {
+    color: var(--color-principal);
+}
+
+header h1 {
+    margin: 0 0 10px 0;
+}
+
+nav {
+    display: flex;
+    gap: 20px;
+}
+
+nav a {
+    color: #a8adc1;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: white;
+    text-decoration: underline;
+}
+
+section {
+    overflow: hidden;
+    margin-bottom: 30px;
+}
+
+h2 {
+    color: var(--color-secundario);
+    border-bottom: 2px solid var(--color-secundario);
+    padding-bottom: 5px;
+}
+
+h2::before {
+    content: "» ";
+}
+
+main > section > p::first-letter {
+    font-size: 1.4em;
+    font-weight: bold;
+    color: var(--color-principal);
+}
+
+a[href^="http"]::after {
+    content: " ↗";
+}
+
+.foto {
+    float: left;
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin: 0 20px 10px 0;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid var(--color-secundario);
+    padding: 8px;
+    text-align: left;
+}
+
+th {
+    background-color: var(--color-secundario);
+    color: var(--color-claro);
+}
+
+tbody tr:nth-child(even) {
+    background-color: var(--color-tarjeta);
+}
+
+.hobbies {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.tarjeta {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background-color: var(--color-tarjeta);
+    padding: 15px;
+    border: 1px solid #cccccc;
+}
+
+.tarjeta:hover {
+    background-color: white;
+    border-color: var(--color-secundario);
+}
+
+.tarjeta span {
+    font-size: 2rem;
+}
+
+.tarjeta p {
+    margin: 0;
+}
+
+li:first-child {
+    font-weight: bold;
+}
+
+footer {
+    text-align: center;
+    margin-top: 40px;
+}
+
+footer a {
+    color: #acc1d5;
+}
